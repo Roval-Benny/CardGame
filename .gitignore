@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CardGame
+/CardGame/bin/Debug/net6.0
+/CardGame/obj
+/CardGameTest/bin/Debug/net6.0
+/CardGameTest/obj
